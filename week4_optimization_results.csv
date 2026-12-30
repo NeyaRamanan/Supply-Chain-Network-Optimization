@@ -1,0 +1,11 @@
+Scenario,Warehouse,Distribution centre,Units shipped,Cost per unit,Total route cost
+Normal,Chennai,Coimbatore,250,4,1000
+Normal,Bengaluru,Kochi,300,4,1200
+Normal,Bengaluru,Mysuru,100,6,600
+Normal,Hyderabad,Vijayawada,200,4,800
+Normal,Hyderabad,Mysuru,150,5,750
+Bengaluru capacity reduced,Chennai,Coimbatore,250,4,1000
+Bengaluru capacity reduced,Chennai,Mysuru,100,7,700
+Bengaluru capacity reduced,Bengaluru,Kochi,300,4,1200
+Bengaluru capacity reduced,Hyderabad,Vijayawada,200,4,800
+Bengaluru capacity reduced,Hyderabad,Mysuru,150,5,750
